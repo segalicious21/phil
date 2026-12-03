@@ -2835,3 +2835,4 @@ scan: 16 candidates in 48h window, all soccer (FCSB-Farul Romania SuperLiga, Yor
 2026-12-03T02:08:48Z cycle done: settled 0, placed 0, cash $968.06 (LIGHT, pacing)
 2026-12-03T02:54:52Z cycle done: settled 0, placed 0, cash $968.06 (LIGHT; resolve.py fetch-failed 64 legacy Polymarket rows as expected on kalshi branch)
 2026-12-03T03:41:24Z cycle done: settled 0, placed 0, cash $968.06 (LIGHT, pacing; resolve.py fetch-failed 64 legacy Polymarket rows as expected; 2 open positions both pre-existing Polymarket bets, unresolvable on kalshi branch)
+2026-12-03T04:27:32Z cycle done: settled 0, placed 0, cash $968.06 (LIGHT, pacing; resolve.py fetch-failed 64 legacy Polymarket rows as expected; 2 open positions unchanged, both legacy Polymarket)
