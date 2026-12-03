@@ -8221,6 +8221,17 @@ its mid. Write the raw model number in the note. A lean beyond 0.03 needs
 a published consensus, or a state-level data point that postdates the
 book's last move, cited in the note. Forecast-only. Re-grade at event 8.
 
+**Events 5-7 (RETRO-20261203-1440).** Summed dBrier: wk Nov 14 -0.036, wk
+Nov 21 +0.014 (graded 8 days late, after a LIGHT tick skipped it), wk Nov 28
++0.135. The wk Nov 28 model centre was ~193K, and the print came in at
+[180K, 185K). Total over events 5-7 is +0.113, and over events 2-7 it is
++0.476. The 0.03 cap shrinks the loss but does not flip its sign.
+**Pre-registered for event 8 (wk Dec 5, print 2026-12-10; rows recorded
+2026-12-03 13:55Z):** if event 8 sums positive too, record claims rungs at
+the mid (a lean of 0.01 or less) unless a cited consensus or state-level
+data point supports a lean. If event 8 sums zero or below, the 0.03 band
+stands.
+
 ## 2026-10-02 18:57Z update: one `outside-view-veto` and one `wide-spread-veto` row settled, post-count pair graded (FULL tick, RETRO-20261002-1857)
 
 | Row | own/mkt | Side | Edge | Result | CF pnl |
