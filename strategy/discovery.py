@@ -40,6 +40,8 @@ KALSHI_ECON_SERIES = ["KXCPI", "KXCPIYOY", "KXCPICORE", "KXCPICOREYOY",
 # verified live 2026-10-22 (KXRUT, KXVIX, KXDJIU had no open markets).
 KALSHI_INDEX_SERIES = ["KXINX", "KXINXU", "KXINXY", "KXNASDAQ100", "KXNASDAQ100U",
                        "KXNASDAQ100Y", "KXDJI"]
+# Oil and gold brackets, verified live 2026-12-05 (all four had open markets).
+KALSHI_COMMODITY_SERIES = ["KXWTI", "KXWTIW", "KXBRENTW", "KXGOLDW"]
 
 
 def venue():
@@ -57,6 +59,10 @@ def kalshi_queries(now, min_end, horizon, iso, base):
          "ascending": "false", "series_ticker": ",".join(KALSHI_INDEX_SERIES)},
         {**base, "_label": "kalshi-econ-series", "order": "volume24hr",
          "ascending": "false", "series_ticker": ",".join(KALSHI_ECON_SERIES)},
+        # Operator 2026-12-05: commodities back — the index+econ lanes alone
+        # gave ~5 forecasts/day, too few for the 2027-01-31 judgement.
+        {**base, "_label": "kalshi-commodity-series", "order": "volume24hr",
+         "ascending": "false", "series_ticker": ",".join(KALSHI_COMMODITY_SERIES)},
     ]
 
 
