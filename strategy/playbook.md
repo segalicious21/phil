@@ -7611,6 +7611,15 @@ family forecast-only.
   row. At the October ladder re-grade, split the grading by whether the
   month trended. If a flat or reversing month shows the raw-drift est
   losing to the mid, revert to the mid (not to driftless).
+- **Low-confidence screener divergence on a held scheduled-econ row
+  is not a re-research trigger (RETRO-20261209-1910, n=1).** Haiku put
+  Fed Dec H25 at ~0.25 against a 0.92 mid every FULL cycle from 11-26
+  to 12-09 (a stale-memory read, conf `low`). The sourced FedWatch
+  forecast 7934b98227fb (0.95) won and beat the mid (dBrier -0.0031).
+  Rule: when the row already has a sourced forecast and nothing new has
+  been published since, log it as "held <id>" and spend the slot
+  elsewhere. Re-research only on a new print, a new speech or a moved
+  benchmark.
 - **NEW: feed-backed families get a mechanical look that does not
   depend on screener divergence (sensing).** The Parcl home-value
   family was in the scan pool and screened **362 times over 14 days
