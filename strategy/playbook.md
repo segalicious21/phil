@@ -8241,6 +8241,17 @@ the mid (a lean of 0.01 or less) unless a cited consensus or state-level
 data point supports a lean. If event 8 sums zero or below, the 0.03 band
 stands.
 
+**Event 8 (RETRO-20261210-1545): wk Dec 5 printed in [190K, 195K).** All 6
+rows leaned up 0.005-0.03. The print sat in the modal bracket, and the rows
+summed dBrier +0.0048. The 205K rung leaned +0.03 and lost the most of the
+tail rows. Events 2-8 total +0.481. **The pre-registered branch fires.
+Rule (supersedes the 0.03 band): record every claims rung within 0.01 of
+its mid.** A lean beyond 0.01 needs a published consensus, or a
+state-level data point that postdates the book's last move, cited in the
+note. Write the raw model number in the note. Forecast-only. Haiku
+screener reads of claims rungs that cite "2025 prints" are memory, not
+evidence: 2026 prints have run 180K-205K.
+
 ## 2026-10-02 18:57Z update: one `outside-view-veto` and one `wide-spread-veto` row settled, post-count pair graded (FULL tick, RETRO-20261002-1857)
 
 | Row | own/mkt | Side | Edge | Result | CF pnl |
