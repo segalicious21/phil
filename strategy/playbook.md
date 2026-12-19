@@ -8252,6 +8252,14 @@ note. Write the raw model number in the note. Forecast-only. Haiku
 screener reads of claims rungs that cite "2025 prints" are memory, not
 evidence: 2026 prints have run 180K-205K.
 
+**Event 9 (RETRO-20261219-0600): wk Dec 12 printed 181K, in [180K, 185K).**
+The model centre was ~192K. Every rung was clamped to 0.01 above its mid,
+and the 6 rows summed dBrier +0.0315. Unclamped, the raw model numbers
+would have summed about +0.131 on the four live rungs. Events 2-9 total
++0.513. The 0.01 rule stands. The wk Dec 12 drop came with a DOL caveat:
+cyberattacks on UI systems in 17+ states likely depressed filings. Grade
+the wk Dec 19 rebound rungs against that caveat.
+
 ## 2026-10-02 18:57Z update: one `outside-view-veto` and one `wide-spread-veto` row settled, post-count pair graded (FULL tick, RETRO-20261002-1857)
 
 | Row | own/mkt | Side | Edge | Result | CF pnl |
