@@ -9145,6 +9145,19 @@ unexplained gap, drop the sit-at-ladder clause for Brent. If it settles
 on the ladder side, the clause stands. WTI is unaffected (its rules name
 the contract).
 
+**WTI Dec 21 daily (RETRO-20261222-0110): tally 6 decisions, 3-3.** The
+12-20 rows (`cbd97d4034b0`, `953c69768c92`, `0d11c51b9ff2`) centred on
+the named contract CLG27's Fri settle of 80.69, with the ladder centred
+~80.97 and sd 1.35 read from the ladder. All three rungs sat 0.05 under
+the mid. All settled Yes (CLG27 > 81.49), live dBrier sum +0.160, market
+closer. **Recording rule (extends the equity-index near-mid rule to
+commodity ladders):** if the named contract's last settle is within
+about 0.25 sd of the ladder centre, and the gap is unexplained (no
+sourced quote after that settle, no sourced vol), record each rung
+within 0.02 of the mid. Put the raw model number in the note. A
+spread-sized gap from the wrong contract is still handled by the
+reference-gap rule above. Stays forecast-only. Next re-grade at 8.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
