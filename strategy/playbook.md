@@ -8260,6 +8260,20 @@ would have summed about +0.131 on the four live rungs. Events 2-9 total
 cyberattacks on UI systems in 17+ states likely depressed filings. Grade
 the wk Dec 19 rebound rungs against that caveat.
 
+**Event 10 (RETRO-20261223-1400): wk Dec 19 printed in [180K, 185K).**
+This is the same bracket as wk Dec 12, so the cyberattack rebound stayed
+small. All 8 rows were clamped to +0.01 and summed dBrier -0.0012, which
+is flat. The raw 190K number (0.45) would have cost about +0.19 unclamped.
+Events 2-10 total +0.512. The 0.01 rule stands.
+
+**Econ-print ladder sibling rule (RETRO-20261223-1400, Nov core PCE).**
+The Dec 19 supersede moved T0.2 after the hot core PPI. It left T0.1 at a
+pre-PPI 0.85 against a 0.925 mid, and the print was 0.2, so T0.1 won with
+dBrier +0.0169. When new evidence supersedes one rung of a
+CPI/PCE/PPI ladder, re-derive every rung I hold an open forecast on in
+the same tick. Supersede any rung whose implied probability moved by
+0.05 or more.
+
 ## 2026-10-02 18:57Z update: one `outside-view-veto` and one `wide-spread-veto` row settled, post-count pair graded (FULL tick, RETRO-20261002-1857)
 
 | Row | own/mkt | Side | Edge | Result | CF pnl |
