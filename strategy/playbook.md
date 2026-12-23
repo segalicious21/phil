@@ -9158,6 +9158,15 @@ within 0.02 of the mid. Put the raw model number in the note. A
 spread-sized gap from the wrong contract is still handled by the
 reference-gap rule above. Stays forecast-only. Next re-grade at 8.
 
+**WTI Dec 22 daily (RETRO-20261223-0145): tally 7 decisions, 3-4.**
+`661fc68dffa9` (>81.49, 0.37 vs mid 0.39, recorded 12-20 on a stale Fri
+settle, already shaded 1/3 toward the mid) settled Yes, dBrier +0.025,
+market closer. The near-mid rule would have put it at 0.37-0.39 anyway.
+The lean was the same sign as the Dec 21 rows, so this is not independent
+evidence, but it is a fourth commodity-ladder decision lost to the market.
+Bettable bar now needs own closer on the next 4 of 5 with sourced vol.
+Re-grade at 8 as planned.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
