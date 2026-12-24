@@ -9181,6 +9181,14 @@ evidence, but it is a fourth commodity-ladder decision lost to the market.
 Bettable bar now needs own closer on the next 4 of 5 with sourced vol.
 Re-grade at 8 as planned.
 
+**Gold + Brent Dec 24 weekly (RETRO-20261224-2250): tally 9 decisions,
+4-5.** Gold (`a9120035d0f9`, `27a5bb1b5bf7`, both No, sum -0.021) went to
+own, but both rows sat within 0.01 of the mid by rule, so it's a rounding
+win. Brent (`a36b8cd2fd84`, No, +0.0075) went to the market. Neither had a
+sourced vol. **Re-grade at 8 (passed): bar not met.** Stays forecast-only.
+The Brent headline-vs-ladder clause is untested: own centre sat on the
+ladder. Next re-grade at 12 decisions, same sourced-vol requirement.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
@@ -9293,6 +9301,14 @@ about +0.13 against the mid. The near-mid rule saved that. The raw model
 sat below the book again, as on Oct 22 and Oct 26 (Nov 4 missed above
 it). No rule change. The rungs stay
 forecast-only, within 0.02 of the mid.
+
+**Settled 2026-12-24 (RETRO-20261224-2250):** six SPX Dec-24 rungs
+(10am >7390/7400/7410, 1pm >7385/7400/7415) recorded from a sourced spot
+(Dec 23 close 7378.44 plus ES pre-open) all resolved Yes. dBrier summed to
+-0.011, a tie. Own was flatter than the book, and an up-day split the
+result. All six are in-band, so in-band n is 22: mid closer on 17, own on 4,
+1 tie. The 7390 raw model (0.58 vs mid 0.72) would have cost about +0.098
+recorded raw. The near-mid rule saved it again. No rule change.
 
 ## 2026-11-02 19:55Z update: 18 legacy veto rows from the 15:04Z bulk settlement graded (FULL tick, RETRO-20261102-1955)
 
