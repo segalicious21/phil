@@ -9189,6 +9189,15 @@ sourced vol. **Re-grade at 8 (passed): bar not met.** Stays forecast-only.
 The Brent headline-vs-ladder clause is untested: own centre sat on the
 ladder. Next re-grade at 12 decisions, same sourced-vol requirement.
 
+**WTI Dec 24 daily (RETRO-20261225-0250): tally 10 decisions, 4-6.**
+`d9b471098b78` (>80.99 Yes 0.12 vs ask-only 0.04; sourced intraday
+80.60-80.95, early-close settle not yet printed) settled No, +0.0128,
+market closer. `8ddf500a138b` (>86.49 No 0.99 vs 0.96) won, -0.0015, a
+rounding echo. Sum +0.011. With hours to settle and a sourced spot just
+under the rung, my residual was 3x the book's and the book was right. That's
+n=1, so no rule yet. If it repeats, cap the late-cross residual near the
+book. Spot sourced, vol unsourced, so the bar is untested. Re-grade at 12.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
