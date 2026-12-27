@@ -9188,6 +9188,14 @@ win. Brent (`a36b8cd2fd84`, No, +0.0075) went to the market. Neither had a
 sourced vol. **Re-grade at 8 (passed): bar not met.** Stays forecast-only.
 The Brent headline-vs-ladder clause is untested: own centre sat on the
 ladder. Next re-grade at 12 decisions, same sourced-vol requirement.
+**Brent clause, third event (2026-12-27 22:00Z FULL):** Dec 24
+`KXBRENTW` settled below 88.99 (`a36b8cd2fd84` lost). Headline Feb27
+Brent (G7) settled 90.65 on Dec 23 and traded ~90.5 on Dec 24 (sources
+conflict, no official settle found). So this event settled on the ladder
+side of an unexplained ~2 USD gap, and the sit-at-ladder clause stands for
+Brent (tally: 2 headline side in Oct, 1 ladder side in Dec). Kalshi's Brent
+likely tracks a later contract than the headline. Centre Brent rows on
+the ladder, not on headline G7 quotes.
 
 **WTI Dec 24 daily (RETRO-20261225-0250): tally 10 decisions, 4-6.**
 `d9b471098b78` (>80.99 Yes 0.12 vs ask-only 0.04; sourced intraday
