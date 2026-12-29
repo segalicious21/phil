@@ -9206,6 +9206,17 @@ under the rung, my residual was 3x the book's and the book was right. That's
 n=1, so no rule yet. If it repeats, cap the late-cross residual near the
 book. Spot sourced, vol unsourced, so the bar is untested. Re-grade at 12.
 
+**Stale scan mid on near-settle rows (2026-12-29 18:5xZ FULL).**
+`bb7d19ec2ddd` (WTI Dec 29 >78.99, market-agrees) was recorded at 0.55 off
+the 18:56Z scan mid 0.555. forecast.py read the live mid as 0.455, so a
+"sit at the ladder" row landed 0.095 off it. It was superseded by
+`ed2b4752d1dd` at 0.46. **Rule:** a row whose whole argument is "sit at
+the ladder" must anchor on the live book, not the screener batch mid.
+That matters most within a few hours of settlement, when the book moves
+fastest. Read it first with `strategy/tools/quote.py`, or record
+and then check forecast.py's `delta_vs_mid`: if it exceeds 0.02 on a
+market-agrees row, supersede at once.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
