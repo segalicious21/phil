@@ -9217,6 +9217,22 @@ fastest. Read it first with `strategy/tools/quote.py`, or record
 and then check forecast.py's `delta_vs_mid`: if it exceeds 0.02 on a
 market-agrees row, supersede at once.
 
+**WTI Dec 29 daily (RETRO-20261230-0310): tally 13 decisions, 4-8-1.**
+All six `KXWTI-26DEC2918` rows settled No (CLG27 < 78.99). The 12-25
+ladder (`d122acc7a54e` 0.33 vs 0.28, `58dd0bc17c2b` 0.26 vs 0.20,
+`75c155252d16` at mid) lost +0.058. The 12-26 interpolation sat on the
+mid (tie). The 12-29 row lost +0.014 (plus the superseded stale-anchor
+row). **Re-grade at 12 (passed): bar not met, stays forecast-only. Next
+re-grade at 16.** The 12-25 upside rungs broke the near-mid rule
+(RETRO-20261222-0110): the gap was about 0.16 sd and vol unsourced, yet
+they sat 0.05-0.06 above the mid with an "edge below min_edge" note.
+**Clarification:** the near-mid recording rule binds no-edge and
+market-agrees rows exactly as it binds bet candidates. "Not enough edge
+to bet" is never a reason to record off the mid when the rule applies.
+This is the second WTI decision where I put more upside tail than the
+book and lost (Dec 24 `d9b471098b78`), so on unsourced-vol ladders, the
+book's tail is the ceiling.
+
 ## RETRO-20261020-0415 tally: Kalshi sports series-state / prop market-agrees rows
 
 Three market-agrees rows settled together and the market was closer on all
