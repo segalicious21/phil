@@ -8266,6 +8266,17 @@ small. All 8 rows were clamped to +0.01 and summed dBrier -0.0012, which
 is flat. The raw 190K number (0.45) would have cost about +0.19 unclamped.
 Events 2-10 total +0.512. The 0.01 rule stands.
 
+**Event 11 (RETRO-20261231-1355): wk Dec 26 printed in [185K, 190K).**
+The 185K rung won and the 190K rung lost. All 6 rows were clamped to +0.01
+and summed dBrier -0.0238. The model centre (~185K) sat right at the print
+this time. Unclamped raw numbers (0.93/0.84/0.69/0.50/0.31/0.16) would have
+summed about -0.259 against the mid, the first event where the raw model
+clearly won. Over events 9-11 the raw-vs-mid sum is still positive
+(+0.131 +0.19 -0.259 = +0.062), so one good event does not lift the clamp.
+Events 2-11 total +0.488. The 0.01 rule stands. Re-grade the raw model at
+event 14: if raw-vs-mid over events 9-14 sums below zero, a lean up to
+0.03 becomes allowed again.
+
 **Econ-print ladder sibling rule (RETRO-20261223-1400, Nov core PCE).**
 The Dec 19 supersede moved T0.2 after the hot core PPI. It left T0.1 at a
 pre-PPI 0.85 against a 0.925 mid, and the print was 0.2, so T0.1 won with
