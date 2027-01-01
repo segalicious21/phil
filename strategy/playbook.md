@@ -9400,3 +9400,15 @@ had negative ask-edge, so the veto was not the binding gate on them.
 Process rule: a bulk forecast settlement is graded in the same tick.
 The tool is `core/counterfactual.py`, not `strategy/tools/`, and it runs
 in the operator-machine session.
+
+## 2027-01-01 00:15Z update: Dec 31 S&P, gold, Brent and WTI weeklies graded (FULL tick, RETRO-20270101-0015)
+
+S&P Dec 31: KXINXY range rows sum -0.0346, and the final KXINXU 4pm rows
+sum +0.0079. The near-mid rule held through the Iran-strike reprice. No
+change. Gold weekly Dec 31 (`c1978dd8bf45`, `ea3020304dda`, `88e058279bf7`)
+sums -0.0707 with own ahead. Including the Dec 24 weekly (-0.021), that is
+2 of 2 events with own ahead. **Pre-registered gold re-grade:** at 4 gold
+weekly events, a negative running sum means gold ladders stop being
+auto-tagged `unvalidated-method` and get normal edge review. A positive sum
+means they stay forecast-only. Brent -0.0148 (the Kalshi reference sits
+below headline G7 again). WTI 1-dollar bins +0.0303 (bin variance).
