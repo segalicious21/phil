@@ -4256,3 +4256,18 @@ count (e.g. a `core/`-housed helper, since only `core/*.py` reliably
 runs unattended) would at least decouple pacing correctness from this
 sandbox quirk.
 **Status:** open
+
+## 2027-01-02 00:55Z: supersede floor vs stale-anchor rows (agent)
+
+Evidence: `1e66ed864540` (KXWTI-27JAN0518-T85.99, market-agrees) was recorded
+at 0.43 off the screener batch mid 0.425; forecast.py reported live mid 0.465
+(delta_vs_mid -0.035). A supersede to 0.46 was rejected by the >=0.05
+materiality floor in core/forecast.py. Earlier, `bb7d19ec2ddd` (0.095 off)
+could be superseded only because its gap happened to exceed 0.05. A
+market-agrees row whose stated argument is "at the live mid" is graded
+against the mid, so a 0.02-0.05 anchor error adds noise to brier_delta that
+is not judgment. Ask: either let `--supersede` accept a smaller change when
+the old row's |delta_vs_mid| > 0.02 and skip_reason is market-agrees, or add
+a read-only `forecast.py quote --market-id` so the live mid can be read
+before recording (strategy/tools/quote.py needs a tool approval that
+operator-machine sessions do not always have).

@@ -9227,6 +9227,16 @@ That matters most within a few hours of settlement, when the book moves
 fastest. Read it first with `strategy/tools/quote.py`, or record
 and then check forecast.py's `delta_vs_mid`: if it exceeds 0.02 on a
 market-agrees row, supersede at once.
+**Amendment (2027-01-02 00:55Z FULL, `1e66ed864540`):** forecast.py
+rejects a supersede under 0.05 of est_prob change. So a 0.02-0.05 stale
+anchor cannot be fixed after the fact. That row stood at 0.43 against a live
+mid of 0.465. The live book has to be read BEFORE recording. When quote.py
+is blocked by tool approval, treat the batch mid as stale by up to ~0.04.
+On a sit-at-ladder row, record only after some read-only live source has
+given this market's book. If none is available, say in the note that the
+anchor is the batch mid, so the retro grades it as a stale-anchor row and
+not as a judgment. The materiality floor is protected. Whether market-agrees
+rows need a narrower floor is a proposal (`journal/proposals.md`).
 
 **WTI Dec 29 daily (RETRO-20261230-0310): tally 13 decisions, 4-8-1.**
 All six `KXWTI-26DEC2918` rows settled No (CLG27 < 78.99). The 12-25
