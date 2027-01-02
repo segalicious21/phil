@@ -1,5 +1,5 @@
 scan: discovery.py supplied 3 queries
-scan: query 'kalshi-index-series' -> 339 candidates
-scan: query 'kalshi-econ-series' -> 20 candidates
-scan: query 'kalshi-commodity-series' -> 52 candidates
-scan: 411 candidates total within 336.0h
+scan: query 'kalshi-index-series' -> 481 candidates
+scan: query 'kalshi-econ-series' -> 34 candidates
+scan: query 'kalshi-commodity-series' -> 88 candidates
+scan: 603 candidates total within 336.0h

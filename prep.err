@@ -1,1 +1,1 @@
-screen: prepared 300 markets in 15 batches under reports\screener-work\20261229T023924Z; day batches 15/150 ({'cloud': 0, 'operator': 15}). Spawn one Task subagent per batch with subagent_prompt_template, then run: python3 core/screen.py collect --dir reports\screener-work\20261229T023924Z
+screen: prepared 123 markets in 7 batches under reports\screener-work\20270102T004059Z; day batches 7/150 ({'cloud': 0, 'operator': 7}). Spawn one Task subagent per batch with subagent_prompt_template, then run: python3 core/screen.py collect --dir reports\screener-work\20270102T004059Z
