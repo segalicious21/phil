@@ -1,6 +1,6 @@
 {
-  "day": "2027-01-01",
-  "batches": 15,
-  "markets_screened": 254,
-  "last_prepare_utc": "2027-01-01T16:32:00Z"
+  "day": "2027-01-02",
+  "batches": 7,
+  "markets_screened": 123,
+  "last_prepare_utc": "2027-01-02T00:40:59Z"
 }
